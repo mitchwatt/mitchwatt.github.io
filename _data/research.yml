@@ -16,6 +16,18 @@
       abstract: >-
         We introduce *markup equilibrium*---an extension of Walrasian equilibrium in which consumers pay a fixed percentage markup over producer prices. In quasilinear markets, markup equilibria exist despite non-convexities. They are resource-feasible and envy-free, incur no budget deficit, and require little more communication and computation than the ordinary Walrasian equilibrium. The associated markup mechanism is asymptotically incentive-compatible. We also introduce a Bound-Form First Welfare Theorem, which states that for any feasible allocation, the welfare loss compared to the first-best is bounded, using any price vector, by the sum of the resulting *(i)* budget surplus and *(ii)* rationing losses suffered by the participants. Using producer prices, this bound implies that any markup equilibrium with a small markup and few unallocated goods is nearly efficient.
 
+    - title: "On Decreasing Returns to Bidders: Reserves, Regularity, and Risk Aversion"
+      status: "Forthcoming in Economics Letters"
+      coauthors:
+        - name: "Scott Duke Kominers"
+          url: "https://www.scottkom.com/"
+      citation: "*Economics Letters*, forthcoming."
+      links:
+        - label: "Author manuscript"
+          url: "https://scottkom.com/assets/articles/Kominers_Watt_On_Decreasing_Returns_to_Bidders.pdf"
+      abstract: >-
+        We characterize when recruiting more bidders yields diminishing returns. Myerson regularity is equivalent to concavity in sample size for every expected order statistic below the maximum. In a second-price auction with a fixed reserve, diminishing returns to expected revenue can be checked by comparing what the second and third bidders add. A monotone hazard rate guarantees diminishing returns at every reserve. When expected revenue is concave in the number of bidders at a given reserve, so is a risk-averse seller's expected utility.
+
     - title: "Concavity of order statistics in sample size: Implications for auction design"
       status: "Published at Economics Letters"
       citation: "*Economics Letters*, 256 (2025): 112628."
