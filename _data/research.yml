@@ -26,7 +26,7 @@
         - label: "Author manuscript"
           url: "https://scottkom.com/assets/articles/Kominers_Watt_On_Decreasing_Returns_to_Bidders.pdf"
       abstract: >-
-        We characterize when recruiting more bidders yields diminishing returns. Myerson regularity is equivalent to concavity in sample size for every expected order statistic below the maximum. In a second-price auction with a fixed reserve, diminishing returns to expected revenue can be checked by comparing what the second and third bidders add. A monotone hazard rate guarantees diminishing returns at every reserve. When expected revenue is concave in the number of bidders at a given reserve, so is a risk-averse seller's expected utility.
+        We show that Myerson regularity is necessary and sufficient for the expected k-th highest of n i.i.d. draws to be concave in n for every k ≥ 2. Under regularity, expected second-price revenue is concave in the number of bidders for every fixed reserve if and only if the second bidder adds at least as much expected revenue as the third when the reserve equals the lower tercile of values. A monotone hazard rate guarantees this inequality. Moreover, whenever expected revenue is concave at a given reserve, so is a risk-averse seller’s expected utility.
 
     - title: "Concavity of order statistics in sample size: Implications for auction design"
       status: "Published at Economics Letters"
